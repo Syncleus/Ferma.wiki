@@ -9,9 +9,9 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="58.99712mm"
-   height="63.491272mm"
-   viewBox="0 0 209.04491 224.96907"
+   width="48.99712mm"
+   height="53.491272mm"
+   viewBox="0 0 173.61184 189.536"
    id="svg2"
    version="1.1"
    inkscape:version="0.91 r13725"
@@ -26,20 +26,20 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="7.6449856"
-     inkscape:cx="108.06376"
-     inkscape:cy="117.71672"
+     inkscape:cx="66.736981"
+     inkscape:cy="100.00018"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
-     inkscape:window-width="2880"
-     inkscape:window-height="1673"
+     inkscape:window-width="2560"
+     inkscape:window-height="1491"
      inkscape:window-x="0"
      inkscape:window-y="31"
      inkscape:window-maximized="1"
-     fit-margin-top="5"
-     fit-margin-left="5"
-     fit-margin-right="5"
-     fit-margin-bottom="5" />
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
   <metadata
      id="metadata7">
     <rdf:RDF>
@@ -56,7 +56,7 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-673.60586,-338.16947)">
+     transform="translate(-691.32239,-355.88601)">
     <g
        id="g4580"
        transform="translate(-1.210083,4.7148743)">
