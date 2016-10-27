@@ -19,7 +19,7 @@ h2(#untyped-mode-example). Untyped Mode Example
 
 In untyped mode there is no automatic typing. Whatever class is explicitly indicated is the type that will be instantiated when performing queries. Lets start with a simple example domain.
 
-```javs
+```java
 public class Person extends VertexFrame {
   public String getName() {
     return getProperty("name");
