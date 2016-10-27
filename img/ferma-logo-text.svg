@@ -9,9 +9,9 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="79.062218mm"
+   width="121.43004mm"
    height="53.491272mm"
-   viewBox="0 0 280.14171 189.536"
+   viewBox="0 0 430.26391 189.536"
    id="svg2"
    version="1.1"
    inkscape:version="0.91 r13725"
@@ -25,9 +25,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="5.2294961"
-     inkscape:cx="127.75825"
-     inkscape:cy="77.395807"
+     inkscape:zoom="4.3926529"
+     inkscape:cx="215.13196"
+     inkscape:cy="94.768003"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -164,13 +164,14 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="850.35083"
-       y="464.9509"
-       id="text3438"
+       x="849.08142"
+       y="482.82199"
+       id="text3539"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
-         id="tspan3440"
-         x="850.35083"
-         y="464.9509">Ferma</tspan></text>
+         id="tspan3541"
+         x="849.08142"
+         y="482.82199"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:90px;line-height:125%;font-family:Clean;-inkscape-font-specification:'Clean, Normal';text-align:start;writing-mode:lr-tb;text-anchor:start">Ferma</tspan></text>
   </g>
 </svg>

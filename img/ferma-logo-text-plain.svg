@@ -7,9 +7,9 @@
    xmlns="http://www.w3.org/2000/svg"
    version="1.1"
    id="svg2"
-   viewBox="0 0 280.14171 189.536"
+   viewBox="0 0 430.26391 189.536"
    height="53.491272mm"
-   width="79.062218mm">
+   width="121.43004mm">
   <defs
      id="defs4" />
   <metadata
@@ -107,13 +107,14 @@
          id="path4652" />
     </g>
     <text
-       id="text3438"
-       y="464.9509"
-       x="850.35083"
+       id="text3539"
+       y="482.82199"
+       x="849.08142"
        style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
-         y="464.9509"
-         x="850.35083"
-         id="tspan3440">Ferma</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:90px;line-height:125%;font-family:Clean;-inkscape-font-specification:'Clean, Normal';text-align:start;writing-mode:lr-tb;text-anchor:start"
+         y="482.82199"
+         x="849.08142"
+         id="tspan3541">Ferma</tspan></text>
   </g>
 </svg>
