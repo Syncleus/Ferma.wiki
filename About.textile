@@ -40,7 +40,7 @@ h2(#dependency). Dependency
 
 To include Ferma in your project of choice include the following Maven dependency into your build.
 
-```java
+```xml
 <dependency>
     <groupId>com.syncleus.ferma</groupId>
     <artifactId>ferma</artifactId>
