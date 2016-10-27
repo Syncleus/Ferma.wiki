@@ -1,4 +1,4 @@
-h1. [[https://github.com/Syncleus/Ferma/wiki/img/ferma-logo-text.png|height=100px]]
+[[https://github.com/Syncleus/Ferma/wiki/img/ferma-logo-text.png|height=100px]]
 
 An ORM / OGM for the TinkerPop graph stack.
 
