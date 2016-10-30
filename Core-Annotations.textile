@@ -8,17 +8,19 @@ Below specifies that annotations that can be used when defining a Frame's interf
 
 h1. Valid on all frames
 
-h2. @@Property@
+h2. @@Property@ annotation
 
 Allowed prefixes: @get@, @is@, @can@, @set@, @remove@
 
 Annotation arguments:
 @value@ - The name of the property
 
-h3. @get@
+h3. @get@ prefix
 
-Valid return types: @? extends Object@
+Valid return types: *Any*
 Valid method arguments: *None*
+
+Get the property value of an element. Used when property is not a boolean value.
 
 example:
 
@@ -27,20 +29,47 @@ example:
 Foobar getFoobar()
 ```
 
+h3. @is@ prefix
+
+Valid return types: @boolean@
+Valid method arguments: *None*
+
+Get the property value of an element. Used when property is a boolean value.
+
+example:
+
 ```java
 @Property("Foobared")
 boolean isFoobared()
 ```
+
+h3. @set@ prefix
+
+Valid return types: *None*
+Valid method arguments: *Any*
+
+Set the property value of an element.
+
+example:
 
 ```java
 @Property("Foo")
 void setFoobar(Foobar foobar)
 ```
 
-|_. annotation |_. method prefix |_. arguments |_. description |_. example |
-| @@Property@ | @get@,@is@,@can@ | @value@ |get the property value of an element | @@Property("name")@ |
-| @@Property@ | @set@ | @value@ | set the property value of an element | @@Property("name")@ |
-| @@Property@ | @remove@ | @value@ | remove the property of an element | @@Property("name")@ |
+h3. @@remove@ prefix
+
+Valid return types: *None*
+Valid method arguments: *None*
+
+Remove the property of an element.
+
+example:
+
+```java
+@Property("Foo")
+void removeFoobar()
+```
 
 h1. Valid on vertices (VertexFrame)
 
