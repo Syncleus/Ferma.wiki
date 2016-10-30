@@ -8,6 +8,35 @@ Below specifies that annotations that can be used when defining a Frame's interf
 
 h1. Valid on all frames
 
+h2. @@Property@
+
+Allowed prefixes: @get@, @is@, @can@, @set@, @remove@
+
+Annotation arguments:
+@value@ - The name of the property
+
+h3. @get@
+
+Valid return types: @? extends Object@
+Valid method arguments: *None*
+
+example:
+
+```java
+@Property("Foo")
+Foobar getFoobar()
+```
+
+```java
+@Property("Foobared")
+boolean isFoobared()
+```
+
+```java
+@Property("Foo")
+void setFoobar(Foobar foobar)
+```
+
 |_. annotation |_. method prefix |_. arguments |_. description |_. example |
 | @@Property@ | @get@,@is@,@can@ | @value@ |get the property value of an element | @@Property("name")@ |
 | @@Property@ | @set@ | @value@ | set the property value of an element | @@Property("name")@ |
