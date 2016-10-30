@@ -18,7 +18,7 @@ Annotation arguments:
 h3. @get@ prefix
 
 Valid return types: *Any*
-Valid method arguments: *None*
+Valid method arguments: @()@
 
 Get the property value of an element. Used when property is not a boolean value.
 
@@ -32,7 +32,7 @@ Foobar getFoobar()
 h3. @is@ prefix
 
 Valid return types: @boolean@
-Valid method arguments: *None*
+Valid method arguments: @()@
 
 Get the property value of an element. Used when property is a boolean value.
 
@@ -46,7 +46,7 @@ boolean isFoobared()
 h3. @set@ prefix
 
 Valid return types: *None*
-Valid method arguments: *Any*
+Valid method arguments: @(Object)@
 
 Set the property value of an element.
 
@@ -60,7 +60,7 @@ void setFoobar(Foobar foobar)
 h3. @@remove@ prefix
 
 Valid return types: *None*
-Valid method arguments: *None*
+Valid method arguments: @()@
 
 Remove the property of an element.
 
@@ -72,6 +72,33 @@ void removeFoobar()
 ```
 
 h1. Valid on vertices (VertexFrame)
+
+h2. @@Adjacency@ annotation
+
+Allowed prefixes: @add@, @get@, @remove@, @set@
+
+Annotation arguments:
+@label@ - The label assigned to the edge which connects the adjacent nodes.
+@direction@ - The direction for the edge which creates the adjacency. It can be assigned any of the values from @org.apache.tinkerpop.gremlin.structure.Direction@.
+
+h3. @add@ prefix
+
+Valid method arguments: @()@, @(ClassInitializer)@, @(ClassInitializer, ClassInitializer)@, @(VertexFrame)@
+
+Adds a node as an adjacency to the current node, and the returns the newly connected node.
+
+h4. @()@ arguments
+
+Valid return types: @VertexFrame@
+
+Creates a new vertex without any type information as well as an untyped edge to connect to it. The newly created VertexFrame is returned.
+
+example:
+
+```java
+@Adjacency("Foo")
+VertexFrame addFoobar()
+```
 
 |_. annotation |_. method prefix |_. arguments |_. description |_. example |
 | @@Adjacency@ | @get@ | @label@, @direction@ | get the vertex or vertices @X@ related to the vertex | @@Adjacency(label="X", direction=Direction.OUT)@ |
